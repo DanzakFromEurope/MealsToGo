@@ -1,5 +1,5 @@
 import * as React from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 import { Searchbar } from "react-native-paper";
 
 function SearchBarComp() {
@@ -22,6 +22,5 @@ export default SearchBarComp;
 const styles = StyleSheet.create({
   container: {
     padding: 16,
-    backgroundColor: "green",
   },
 });
