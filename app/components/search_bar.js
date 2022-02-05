@@ -1,13 +1,23 @@
-import { StatusBar } from "expo-status-bar";
+import * as React from "react";
 import { StyleSheet, Text, View } from "react-native";
+import { Searchbar } from "react-native-paper";
 
-export default function SearchBar() {
+function SearchBarComp() {
+  const [searchQuery, setSearchQuery] = React.useState("");
+  const onChangeSearch = (query) => setSearchQuery(query);
+
   return (
     <View style={styles.container}>
-      <Text>Search</Text>
+      <Searchbar
+        placeholder="Search"
+        onChangeText={onChangeSearch}
+        value={searchQuery}
+      />
     </View>
   );
 }
+
+export default SearchBarComp;
 
 const styles = StyleSheet.create({
   container: {

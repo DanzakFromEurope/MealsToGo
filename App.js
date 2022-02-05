@@ -7,14 +7,14 @@ import {
   Platform,
 } from "react-native";
 
-import SearchBar from "./app/components/search_bar";
-import List from "./app/components/list_view";
+import SearchBarComp from "./app/components/search_bar";
+import ListViewComp from "./app/components/list_view";
 
 export default function App() {
   return (
     <SafeAreaView style={styles.container}>
-      <SearchBar />
-      <List />
+      <SearchBarComp />
+      <ListViewComp />
     </SafeAreaView>
   );
 }
