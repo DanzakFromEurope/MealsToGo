@@ -1,6 +1,7 @@
+import React from "react";
 import { StyleSheet, SafeAreaView, StatusBar, Platform } from "react-native";
 
-import RestaurantsView from "./app/views/restaurants_view";
+import { RestaurantsView } from "./app/views/restaurants.view";
 
 export default function App() {
   return (

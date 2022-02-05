@@ -2,12 +2,12 @@ import * as React from "react";
 import { StyleSheet, View } from "react-native";
 import { Searchbar } from "react-native-paper";
 
-function SearchBarComp() {
+export const SearchBarComp = () => {
   const [searchQuery, setSearchQuery] = React.useState("");
   const onChangeSearch = (query) => setSearchQuery(query);
 
   return (
-    <View style={styles.container}>
+    <View>
       <Searchbar
         placeholder="Search"
         onChangeText={onChangeSearch}
@@ -15,9 +15,7 @@ function SearchBarComp() {
       />
     </View>
   );
-}
-
-export default SearchBarComp;
+};
 
 const styles = StyleSheet.create({
   container: {
