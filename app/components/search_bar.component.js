@@ -16,9 +16,3 @@ export const SearchBarComp = () => {
     </View>
   );
 };
-
-const styles = StyleSheet.create({
-  container: {
-    padding: 16,
-  },
-});

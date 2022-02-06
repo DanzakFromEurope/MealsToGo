@@ -1,17 +1,16 @@
 import { StyleSheet, Text, View } from "react-native";
+import styled from "styled-components/native";
 
 import { RestaurantCard } from "../components/RestaurantsView/restaurant_card.component";
 import { SearchBarComp } from "../components/search_bar.component";
 
+const StyledView = styled.View`
+  padding: 10px;
+`;
+
 export const RestaurantsView = () => (
-  <View style={styles.container}>
+  <StyledView>
     <SearchBarComp />
     <RestaurantCard />
-  </View>
+  </StyledView>
 );
-
-const styles = StyleSheet.create({
-  container: {
-    padding: 16,
-  },
-});

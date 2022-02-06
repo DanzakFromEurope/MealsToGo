@@ -1,11 +1,14 @@
 import React from "react";
 import { Text, View, StyleSheet } from "react-native";
 import { Card } from "react-native-paper";
-import styled from "styled-components";
+import styled from "styled-components/native";
 
-// prettier-ignore
 const CardView = styled.View`
-  paddingTop: 10;
+  padding-top: 10px;
+`;
+
+const StyledCard = styled(Card)`
+  background-color: ${(props) => props.theme.colors.ui.quaternary};
 `;
 
 export const RestaurantCard = ({ restaurant = {} }) => {
@@ -23,23 +26,10 @@ export const RestaurantCard = ({ restaurant = {} }) => {
 
   return (
     <CardView>
-      <Card style={styles.card}>
+      <StyledCard>
         <Card.Title title={name} />
-        <Card.Cover
-          key={name}
-          style={styles.cover}
-          source={{ uri: photos[0] }}
-        />
-      </Card>
+        <Card.Cover key={name} source={{ uri: photos[0] }} />
+      </StyledCard>
     </CardView>
   );
 };
-
-const styles = StyleSheet.create({
-  card: {
-    backgroundColor: "white",
-  },
-  cover: {
-    backgroundColor: "white",
-  },
-});
