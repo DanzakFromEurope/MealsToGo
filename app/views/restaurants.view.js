@@ -5,7 +5,7 @@ import { RestaurantCard } from "../components/RestaurantsView/restaurant_card.co
 import { SearchBarComp } from "../components/search_bar.component";
 
 const StyledView = styled.View`
-  padding: 10px;
+  padding: ${(props) => props.theme.space[3]};
 `;
 
 export const RestaurantsView = () => (
